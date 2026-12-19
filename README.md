@@ -20,6 +20,14 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Video Enhancer
+
+Visit `/tools/files/video-enhancer` to adjust video brightness, contrast, and saturation locally. Includes presets, original preview, real-time export, progress, and cancellation. The tool is also listed in the directory, sidebar search, and sitemap.
+
+Use a recent desktop Chrome or Edge for best export support. Files stay on the device; exports preserve dimensions and include audio, with a target of 30 fps. Output is WebM or MP4 depending on browser support. Keep the tab visible while recording. The 500 MB input limit does not guarantee sufficient memory for long videos. This is color correction, without AI upscaling or detail restoration.
+
+Manual verification: load a short video with audio, apply Low light, compare the original preview, export, and play the download to check brighter frames and audio. Start another export and cancel it. Check an unsupported file and reset the adjustments.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

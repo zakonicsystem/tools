@@ -56,6 +56,7 @@ export const CATEGORIES: Record<string, CategoryInfo>={
 };
 
 export const TOOLS_REGISTRY: ToolItem[]=[
+  { id: "video-enhancer", slug: "video-enhancer", name: "Video Enhancer", category: "files", description: "Enhance video brightness, contrast, and color with private browser processing and video export.", icon: "Film", path: "/tools/files/video-enhancer", searchKeywords: ["video enhancer", "brighten video", "video contrast", "video color", "video editor"] },
   {
     id: "tax-calculator",
     slug: "tax-calculator",
